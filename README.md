@@ -3,10 +3,16 @@
 A small Python project where I look at the percentage of bachelor's degrees earned by women in the USA, from 1970 to 2011, using pandas and line charts.
 
 ## Data
-`percent-bachelors-degrees-women-usa.csv` from Kaggle:
+Dataset: "BachelorsDegreeWomenUSA" on Kaggle, by SureshSrinivas
 https://www.kaggle.com/datasets/sureshsrinivas/bachelorsdegreewomenusa
 
-The data is under the CC0 Public Domain license. Each column is a subject, and each value is the percentage of degrees earned by women in that year.
+File: `percent-bachelors-degrees-women-usa.csv`. It is also in this repository, so you can download it from here.
+
+Each column is a subject (17 subjects), and each value is the percentage of bachelor's degrees earned by women in that year.
+
+Credit: The dataset was shared on Kaggle by SureshSrinivas. The Kaggle page says the data is released by the Department of Education Statistics, and Randal Olson made it available on his personal website.
+
+License: The data is under the CC0 Public Domain license. My code is under Apache 2.0.
 
 ## Questions I answered
 1. Which years are in the data?
